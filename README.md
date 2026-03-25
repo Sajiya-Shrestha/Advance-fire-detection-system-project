@@ -1,1 +1,0 @@
-# Advance-fire-detection-system-project
